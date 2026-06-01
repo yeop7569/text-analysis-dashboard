@@ -20,7 +20,7 @@
 *   **Styling**: Tailwind CSS 4, Lucide React (아이콘)
 *   **State Management**: Zustand
 *   **Data Visualization**: Recharts
-*   **Components**: Radix UI
+*   **Components**: shadcn UI
 
 ---
 
@@ -40,11 +40,7 @@ npm install
 npm run dev
 ```
 
-### 3. 프로젝트 빌드 및 배포 준비
-프로젝트를 배포용 파일로 빌드합니다. 결과물은 `dist` 디렉토리에 생성됩니다.
-```bash
-npm run build
-```
+
 
 ---
 
